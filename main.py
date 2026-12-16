@@ -31,7 +31,7 @@ Soy wax 200 g. Fragrance oils: mahogany 6 g, black teakwood 5 g, dark oak 3 g, f
 2. Cool to 60 C, add all four oils, and stir gently for 2 minutes.
 3. Pour slowly at about 55 C into the warmed jar, tapping out air bubbles; keep the wick centred with a peg.
 4. Cool undisturbed 24 hours, trim the wick to 5 mm, then cure 10 days before first lighting.
-Safety: burn on a heatproof surface for at most 4 hours at a time and never leave a lit candle unattended."""
+Safety: burn on a heatproof surface for at most 4 hours at a time, let the first burn melt a full pool to the edges, trim the wick to 5 mm before each burn, stop when 1 cm of wax remains, and never leave a lit candle unattended."""
 
 MAX_CHARS = 1000
 
