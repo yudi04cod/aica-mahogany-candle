@@ -29,7 +29,7 @@ Original inspired-by candle, one 250 ml jar:
 Soy wax 200 g. Fragrance oils: mahogany 6 g, black teakwood 5 g, dark oak 3 g, frosted lavender 2 g (16 g total, 8% of the wax weight). Wick: one 6 mm cotton wick, about 1 g, centred and stuck to the jar base.
 1. Melt the wax in a double boiler to 75 C; never over direct heat.
 2. Cool to 60 C, add all four oils, and stir gently for 2 minutes.
-3. Pour slowly at about 55 C into the warmed jar; keep the wick centred with a peg.
+3. Pour slowly at about 55 C into the warmed jar, tapping out air bubbles; keep the wick centred with a peg.
 4. Cool undisturbed 24 hours, trim the wick to 5 mm, then cure 10 days before first lighting.
 Safety: burn on a heatproof surface for at most 4 hours at a time and never leave a lit candle unattended."""
 
